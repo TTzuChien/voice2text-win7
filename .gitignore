@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build / Dist
+dist/
+dist_v3/
+dist_installer/
+
+# IDE
+.vscode/
+.idea/
+
+# Large model files (keep in release zip, not in git)
+# vosk-model-small-cn-0.22/ is tracked for completeness
+# but consider git-lfs if it grows
+
+# Embedded Python runtime (keep in release zip)
+# python-embed/ is large and system-dependent,
+# but tracked here for portability
